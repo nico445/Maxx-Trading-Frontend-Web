@@ -1,0 +1,36 @@
+.custom-upload {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    gap: 8px; 
+  }
+  
+  .custom-upload .ant-upload-list {
+    max-width: 200px; 
+    overflow: hidden; 
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
+    order: -1; 
+  }
+  
+  .custom-upload .ant-upload-list-item {
+    display: inline-block; 
+    margin-right: 8px; 
+  }
+  
+  .custom-upload .ant-upload-list-item-name {
+    max-width: 150px; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-upload .ant-btn-circle:hover {
+    color: #19541F !important; 
+    border-color: #19541F !important; 
+    background: #f6ffed !important; 
+  }
+  
+
+  .custom-upload .ant-btn-circle:active {
+    background: #d9f7be !important;
+  } 

@@ -1,0 +1,269 @@
+/* Estilos base */
+.ant-list {
+  padding-bottom: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+.TablePagination {
+  margin-top: 8px;
+  padding: 8px 0;
+}
+
+.chatlist__container {
+  font-family: Plus Jakarta Sans;
+  margin-top: 2rem;
+  gap: 1rem;
+  transition: all 0.3s ease;
+  height: 100%;
+  padding: 16px;
+  background: #fff;
+}
+
+.chatlist__container .ant-list-item {
+  padding: 0 !important;
+  margin-bottom: 16px !important;
+}
+
+.chatlist__container .ant-list-item .ant-list-item-meta {
+  width: 80%;
+  padding: 12px;
+}
+
+.chatlist__container .ant-list-item .ant-list-item-meta-avatar {
+  margin-right: 16px !important;
+}
+
+.chatlist__container .ant-list-item .ant-list-item-meta-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.chatlist__header {
+  padding-left: 20px;
+}
+
+#scrollableDiv {
+  height: 600px;
+  overflow: auto;
+  border: 0;
+}
+
+.chatlist__container .ant-list-item {
+  padding-inline: 10px !important;
+}
+
+.chatlist__container .ant-list-item:hover {
+  background-color: #f5f5f5;
+  transition: background-color 0.3s ease;
+}
+
+.chatlist__search-bar {
+  width: 80%;
+  background-color: #f8f8f8;
+  border: none;
+  color: #707991;
+}
+
+.chatlist__title {
+  font-family: Plus Jakarta Sans;
+  font-size: 20px;
+  text-align: left;
+  margin-left: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 30px 20px 5px;
+}
+
+.chatlist__create-btn {
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 17px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 14px;
+  border-radius: 10px;
+  width: 140px;
+  height: 45px;
+  margin-right: 8rem;
+  margin-bottom: 0.3rem;
+}
+
+.chatlist__create-btn:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.chatlist__message--preview {
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+  display: block;
+}
+
+.chatlist__message--time {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.chatlist__message--time span {
+  font-size: 12px;
+}
+
+.chatlist__empty-chat {
+  padding: 20px;
+  margin-top: 30%;
+  color: #353835;
+  text-align: center;
+  font-family: Plus Jakarta Sans;
+  font-size: 20px;
+}
+
+.chatlist__empty-chat p {
+  align-self: center;
+  justify-self: center;
+}
+
+.chatlist__container ::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chatlist__container ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chatlist__container ::-webkit-scrollbar-thumb {
+  background-color: #80808027;
+  border-radius: 10px;
+}
+
+.chatlist__container .ant-list-item-meta-title a:hover {
+  color: #19541f !important;
+}
+/* Estilos para el drawer */
+.desktop-drawer {
+  width: 50% !important;
+  left: auto !important;
+  right: 0 !important;
+  top: 0 !important;
+  height: 100vh !important;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+  border-left: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.mobile-drawer {
+  width: 100% !important;
+}
+
+/* Sobrescribir estilos  de Ant Design */
+.ant-drawer-content {
+  overflow: visible !important;
+}
+
+.ant-drawer-right.ant-drawer-open .ant-drawer-content-wrapper {
+  box-shadow: none !important;
+}
+
+/* Media queries específicas para el drawer */
+@media (min-width: 801px) {
+  .desktop-drawer .ant-drawer-content-wrapper {
+    width: 60% !important;
+    transform: none !important;
+    right: 0 !important;
+    left: auto !important;
+  }
+
+  .desktop-drawer .ant-drawer-content {
+    border-radius: 8px 0 0 8px;
+  }
+
+  .chatlist__container {
+    width: 40% !important;
+  }
+  .desktop-chat-item {
+    width: 80% !important; 
+    max-width: 80%; 
+  }
+}
+
+@media (max-width: 800px) {
+  .mobile-drawer .ant-drawer-content-wrapper {
+    width: 100% !important;
+  }
+
+  .chatlist__container {
+    width: 100% !important;
+  }
+}
+
+/* Asegurar que el contenido del drawer no tenga overflow */
+.chat-drawer .ant-drawer-body {
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Estilos responsivos para móviles */
+@media (max-width: 550px) {
+  .chatlist__container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    
+  }
+
+  .chatlist__header {
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .chatlist__search-bar {
+    width: 75%;
+    margin: 0 auto;
+  }
+
+  .chatlist__title {
+    margin: 15px 5px 5px 5px;
+    font-size: 18px;
+  }
+
+  .chatlist__create-btn {
+    width: auto;
+    padding: 0 10px;
+    height: 36px;
+    font-size: 13px;
+    max-width: 120px;
+    margin-left: 2rem;
+  }
+
+  .chatlist__empty-chat {
+    margin-top: 20%;
+    font-size: 16px;
+  }
+
+  .ant-list-item-meta-avatar {
+    margin-right: 12px !important;
+  }
+
+  .ant-list-item-meta-title {
+    font-size: 14px !important;
+  }
+
+  .ant-list-item-meta-description {
+    font-size: 12px !important;
+  }
+}

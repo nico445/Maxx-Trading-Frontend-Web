@@ -1,0 +1,120 @@
+.pinned-message {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #f0f0f0;
+  top: 0px;
+  padding: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 100;
+  cursor: pointer;
+}
+
+.pinned-message-border {
+  width: 4px;
+  background-color: #19541f;
+  height: 20%;
+  border-radius: 4px;
+  left: 10;
+  position: absolute;
+}
+
+.pinned-message-content {
+  display: flex;
+  align-items: center;
+  margin-left: 12px;
+  flex: 1;
+}
+
+.pinned-message-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 0;
+}
+
+.pinned-message-text {
+  margin-left: 12px;
+}
+
+.pinned-message-title {
+  font-weight: 500;
+  font-size: 15px;
+  font-family: "Plus Jakarta Sans";
+  color: #19541f;
+}
+
+.pinned-message-description {
+  color: #999999;
+  font-size: 12px;
+  font-family: "Plus Jakarta Sans";
+}
+
+.pinned-message-icon {
+  margin-left: auto;
+  margin-right: 20px;
+  font-size: 16px;
+  color: #888;
+}
+
+.pinned-message-delete-btn {
+  color: #ff4d4f !important;
+}
+
+.pinned-message-delete-btn:hover {
+  color: #ff4d4f !important;
+  background-color: transparent !important;
+}
+
+.pinned-message-delete-btn .anticon {
+  color: inherit !important;
+}
+
+.pinned-message-media {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 6px 8px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.pinned-message-media .media-icon {
+  color: #19541f;
+  font-size: 16px;
+}
+
+.pinned-message-media span {
+  font-size: 14px;
+  color: #666;
+}
+
+.pinned-message-image {
+  margin-top: 8px;
+}
+
+.pinned-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.pinned-message-sender {
+  font-size: 14px;
+  color: #333;
+}
+
+.pinned-message-time {
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.pinned-message-description {
+  margin-top: 4px;
+  font-size: 14px;
+  word-break: break-word;
+}

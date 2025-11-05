@@ -1,0 +1,368 @@
+.ads-table-container {
+  padding: 70px;
+  margin: auto;
+  background-color: #f8f8f8;
+  min-height: 80vh;
+}
+
+.ads-section-title {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 600;
+}
+
+.title-table {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  font-family: "Plus Jakarta Sans";
+}
+.pagination-container {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 16px 0;
+  display: flex;
+  justify-content: center;
+
+  border-radius: 8px;
+}
+.ads-table-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.ads-table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ads-section {
+  margin: auto;
+}
+
+.ads-grid {
+  display: grid;
+}
+
+.ad-card {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.ads-grid .ant-card:hover {
+  background-color: #f5f5f5;
+}
+
+.ad-card-left {
+  max-width: 50%;
+  font-family: "Plus Jakarta Sans";
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.ad-card-left a {
+  color: #1890ff;
+  text-decoration: underline;
+}
+
+
+
+.btn-nuevo {
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 17px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 10px;
+  width: 160px;
+  height: 45px;
+  margin-right: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.btn-nuevo:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.search-bar {
+  background-color: #ede9e6;
+  border: none;
+  height: fit-content;
+}
+
+/* Drawer */
+.drawer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawer-title {
+  color: #2c2c2c;
+  font-family: "Plus Jakarta Sans";
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+.progress-container {
+  margin-top: 20px;
+}
+
+.drawer-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.drawer-image-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.drawer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drawer-info h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+.drawer-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #2c2c2c;
+}
+
+/* Estilos para las barras de progreso */
+.progress-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.progress-bar {
+  width: 80%;
+  background-color: #d9d9d9;
+  border-radius: 5px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 5px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.progress.clicks {
+  background-color: #7c987f;
+}
+
+.progress.views {
+  background-color: #19541f;
+}
+
+/* Contenedor para la barra y el porcentaje */
+.progress-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Estilos para el texto del porcentaje */
+.progress-percentage {
+  font-size: 14px;
+  font-weight: bold;
+  color: #212227;
+}
+/* Estilos para las etiquetas de las barras de progreso */
+.progress-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.progress-labels span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #212227;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.clicks-dot {
+  background-color: #7c987f;
+}
+
+.views-dot {
+  background-color: #19541f;
+}
+.ad-card-img {
+  align-content: center;
+}
+
+.ant-table-thead > tr > th.ant-table-cell::before {
+  content: none !important;
+}
+
+.menu-item-delete:hover {
+  color: #ff3b30 !important;
+}
+
+@media (max-width: 1023px) {
+  .ads-table-container {
+    padding: 20px;
+  }
+
+  .ads-table-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ads-table-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-nuevo {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .search-bar {
+    width: 100% !important;
+  }
+
+  .ad-card {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ad-card-left,
+  .ad-card-right {
+    max-width: 100% !important;
+    text-align: left !important;
+  }
+
+  .ad-card-img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+  }
+
+  .metrics-drawer {
+    width: 100% !important;
+  }
+
+  .drawer-image-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .drawer-info {
+    text-align: center;
+  }
+}
+
+/* Tablet específico (768px - 991px) */
+
+/* Mobile pequeño (hasta 480px) */
+@media (max-width: 480px) {
+  .btn-nuevo {
+    height: 45px;
+    padding: 0 10px;
+  }
+
+  .btn-nuevo span {
+    display: none;
+  }
+
+  .btn-nuevo::after {
+    content: "+";
+    font-size: 18px;
+  }
+}
+
+/* Estilos para elementos HTML dentro del texto enriquecido */
+.ad-description p {
+  margin: 0 0 8px 0;
+}
+
+.ad-description strong,
+.ad-description b {
+  font-weight: 600;
+}
+
+.ad-description em,
+.ad-description i {
+  font-style: italic;
+}
+
+.ad-description ul,
+.ad-description ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.ad-description a {
+  color: #1890ff;
+  text-decoration: none;
+}
+
+.ad-description a:hover {
+  text-decoration: underline;
+}
+
+.ad-description h1,
+.ad-description h2,
+.ad-description h3,
+.ad-description h4,
+.ad-description h5,
+.ad-description h6 {
+  margin: 12px 0 8px 0;
+  font-weight: 600;
+}
+
+.ad-description h1 {
+  font-size: 1.8em;
+}
+.ad-description h2 {
+  font-size: 1.6em;
+}
+.ad-description h3 {
+  font-size: 1.4em;
+}
+.ad-description h4 {
+  font-size: 1.2em;
+}
+.ad-description h5 {
+  font-size: 1.1em;
+}
+.ad-description h6 {
+  font-size: 1em;
+}

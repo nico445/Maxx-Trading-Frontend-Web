@@ -1,0 +1,45 @@
+.profile-container {
+  background-color: #f8f8f8;
+  padding: 20px;
+  width: 500px;
+  border-radius: 10px;
+}
+
+.btn-submit {
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 9px;
+  width: 140px;
+  height: 45px;
+}
+
+.btn-submit:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.btn-cancel {
+  color: #ff3b30;
+  text-decoration: underline;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  border: none;
+  background-color: transparent;
+}
+
+.btn-cancel:not(:disabled):not(.ant-btn-disabled):hover {
+  color: #ff3b30 !important;
+  text-decoration: underline;
+  border: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}

@@ -1,0 +1,35 @@
+.TablePage__main-container {
+    display        : flex;
+    justify-content: center;
+    align-items    : center;
+    gap            : 4px;
+    margin-top     : 40px;
+}
+
+.TablePage__btns {
+    color          : gray;
+    font-family: Roboto;
+    font-size: 12px;
+    border-radius  : 50%;
+    transition     : background-color 0.3s, border 0.3s;   
+}
+
+.TablePage__btns-icon{
+    color          : gray;
+    border-radius  : 50%;
+    padding-bottom: 5px;   
+}
+
+.TablePage__btns.active {
+    background-color: #6f896c !important;
+    color           : #fff !important;
+}
+
+.TablePage__ellipsis {
+    padding        : 0 8px;
+    color: gray;
+    font-size      : 14px;
+    display        : flex;
+    align-items    : center;
+    justify-content: center;
+}

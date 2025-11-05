@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: auto;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: normal;
+  src: url("./assets/font/PlusJakartaSans-VariableFont_wght.ttf")
+    format("truetype");
+}

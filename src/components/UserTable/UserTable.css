@@ -1,0 +1,133 @@
+/* Estilos base */
+.tableUser__main-container {
+  padding: 20px;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+}
+
+.title-table {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  font-family: "Plus Jakarta Sans";
+}
+
+.table-container {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-responsive-wrapper {
+  width: 100%;
+  flex: 1;
+}
+
+.pagination-container {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 16px 0;
+  display: flex;
+  justify-content: center;
+  
+  border-radius: 8px;
+}
+
+/* Estilos para desktop */
+.table-font {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 500;
+  font-size: 14px;
+  width: 100%;
+}
+
+.ant-table-tbody > tr > td {
+  border-bottom: none !important;
+}
+
+.ant-table-cell {
+  border-right: none !important;
+}
+
+.ant-table-container {
+  border: none !important;
+}
+
+.ant-table-thead > tr > th {
+  background-color: white !important;
+  color: #000;
+  font-weight: bold;
+  border-bottom: none !important;
+}
+
+/* Estilos para móvil */
+@media (max-width: 600px) {
+  .tableUser__main-container {
+    padding: 10px;
+  }
+  
+  .title-table {
+    font-size: 18px;
+    margin-bottom: 15px;
+    padding: 0 10px;
+  }
+  
+  .mobile-table .ant-table-thead > tr > th {
+    display: none;
+  }
+  
+  .mobile-table .ant-table-tbody > tr > td {
+    display: block;
+    width: 100% !important;
+    padding: 12px 10px !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+  }
+  
+  .mobile-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .mobile-card-row {
+    display: flex;
+    align-items: baseline;
+  }
+  
+  .mobile-label {
+    font-weight: 500;
+    color: #333;
+    min-width: 80px;
+    margin-right: 10px;
+    font-size: 14px;
+  }
+  
+  .mobile-value {
+    flex: 1;
+    word-break: break-word;
+    font-size: 14px;
+  }
+  
+  .group-id {
+    color: #A3ACB3;
+  }
+  
+  .ant-table-cell:last-child {
+    border-bottom: none !important;
+  }
+
+  .pagination-container {
+    margin-top: 16px;
+    margin-bottom: 16px;
+    padding: 12px 0;
+  }
+}

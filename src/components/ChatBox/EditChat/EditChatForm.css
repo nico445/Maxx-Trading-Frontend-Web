@@ -1,0 +1,117 @@
+.editchat__drawer {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.editchat__drawer .ant-drawer-header {
+  border: none;
+}
+
+.editchat__drawer .ant-drawer-header-title {
+  flex-direction: row-reverse;
+}
+
+.editchat__text {
+  font-family: "Plus Jakarta Sans";
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 26px;
+  color: black;
+}
+
+/* Input fields */
+.editchat__chat__input {
+  border: 1px solid #ddd;
+  font-size: 14px;
+  min-height: 50px;
+  margin: 3px auto 8px auto;
+}
+
+/* Users selection */
+
+.editChat__select {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.editChat__select .ant-select-selection-placeholder {
+  top: 60% !important;
+}
+
+.editChat__select .ant-select-selector {
+  min-height: 50px;
+  font-size: 14px;
+  text-justify: center;
+}
+
+/* Members section */
+.editchat__members {
+  margin-top: 16px;
+}
+
+/* Create button */
+.editchat__edit-btn {
+  margin-top: 1rem;
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 10px;
+  width: 160px;
+  height: 45px;
+}
+
+/* Upload section */
+.editchat__col--fullWidth {
+  width: 100%;
+}
+
+.editchat__upload--text {
+  font-family: " Plus Jakarta Sans";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 16px;
+  text-align: center;
+}
+
+.editchat__upload--icon {
+  font-size: 20px;
+  color: black;
+  z-index: 2;
+  position: absolute;
+}
+
+.editchat__upload {
+  width: 100%;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.editchat__edit-btn:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.custom-select .ant-select-selection-placeholder {
+  opacity: 1 !important; 
+  color: rgba(0, 0, 0, 0.25) !important; 
+}
+
+.custom-select .ant-select-selector {
+  padding-left: 11px; 
+}
+
+.no-tags .ant-select-selection-overflow {
+  display: none !important;
+}

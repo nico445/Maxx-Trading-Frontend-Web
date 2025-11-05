@@ -1,0 +1,129 @@
+.logo-max {
+  width: 80%;
+  margin: 20px auto;
+  display: block;
+  padding: 10px;
+}
+
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.menu-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.sidebar__off-btn-container {
+  padding: 16px 0;
+  border-top: 1px solid #f0f0f0;
+  margin-bottom: 24px;
+}
+
+.sidebar__off-btn {
+  padding: 8px 0;
+}
+
+/* Estilo del mensaje */
+.sidebar-message-container .ant-message-notice-content {
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Mensaje personalizado */
+.sidebar-popstate-message {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+}
+
+.sidebar-message-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sidebar-message-icon {
+  color: #faad14;
+  font-size: 18px;
+  margin-top: 3px;
+}
+
+.sidebar-message-body {
+  flex: 1;
+}
+
+.sidebar-message-text {
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.sidebar-message-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Botones */
+.sidebar-message-btn {
+  border-radius: 4px;
+  font-weight: 500;
+  min-width: 60px;
+  transition: all 0.2s;
+}
+
+.sidebar-cancel-btn {
+  border-color: #d9d9d9;
+  color: #555;
+}
+
+.sidebar-cancel-btn:hover {
+  border-color: #19541f !important;
+  color: #19541f !important;
+  background: #f6ffed !important;
+}
+
+.sidebar-confirm-btn {
+  background: #19541f;
+  border-color: #19541f;
+  color: white;
+}
+
+.sidebar-confirm-btn:hover {
+  background: #3a7d40 !important;
+  border-color: #3a7d40 !important;
+  color: white !important;
+}
+
+@media (max-width: 767px) {
+  .logo-max {
+    width: 70%;
+    margin: 20px auto;
+  }
+
+  .menu-container {
+    height: 100vh;
+  }
+
+  .sidebar-message-container {
+    width: 90% !important;
+    left: 5% !important;
+  }
+  
+  .sidebar-message-btn {
+    height: 36px;
+    padding: 0 16px;
+    min-width: 80px;
+  }
+  
+  .sidebar-message-icon {
+    font-size: 20px;
+    margin-top: 4px;
+  }
+}

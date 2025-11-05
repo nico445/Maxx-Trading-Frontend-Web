@@ -1,0 +1,233 @@
+/* Contenedor principal - Modificado para ocupar toda la altura sin espacio sobrante */
+.chatbox__main-container {
+  background: linear-gradient(135deg, #1b5c221a 10%, #34a3538a 54%);
+  display: flex;
+  flex-direction: column;
+  height: 95vh;
+}
+
+/* Nuevo wrapper para el contenido - Ayuda a manejar el espacio entre header y footer */
+.chatbox__content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.chatbox__header {
+  display: flex;
+  align-items: center;
+  background-color: #f8f8f8;
+  padding: 12px 40px;
+  border-bottom: 1px solid #e8e8e8;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+/* Contenedor de mensajes */
+.chatbox__chat-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  min-height: 0;
+  scroll-behavior: smooth;
+}
+
+/* Área de input  */
+.chatbox__input-area {
+  position: sticky;
+  bottom: 0;
+  background: #f8f8f8;
+  padding: 16px 10px;
+  border-top: 1px solid #e8e8e8;
+  z-index: 1;
+}
+
+/* Badge de fecha  */
+.chatbox__chat__date-badge {
+  text-align: center;
+  color: white;
+  background: #72839166;
+  padding: 5px 10px;
+  font-weight: bold;
+  margin: 10px auto;
+  border-radius: 10px;
+  width: 150px;
+}
+
+/* Mensaje cuando no hay chats */
+.chatbox__empty-chat {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #99ca959c;
+  border: none;
+  text-align: center;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+}
+
+/* Scrollbar */
+.chatbox__chat-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chatbox__chat-container::-webkit-scrollbar-thumb {
+  background-color: rgba(128, 128, 128, 0.2);
+  border-radius: 10px;
+}
+
+.chatbox__chat-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Spinner de envío */
+.chatbox__sending-spinner {
+  text-align: center;
+  padding: 8px 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  margin: 0 16px 16px;
+}
+
+/* Animación de mensaje destacado */
+.highlight-message {
+  animation: highlight 2s ease-out;
+}
+
+@keyframes highlight {
+  0% {
+    background-color: rgba(46, 204, 113, 0.4);
+    box-shadow: inset 0 0 0 2px rgba(46, 204, 113, 0.6);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: none;
+  }
+}
+
+/* Mensaje de no permiso */
+.chatbox__no-permission-message {
+  padding: 16px;
+  text-align: center;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  margin: 0 16px 16px;
+  color: #666;
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 881px) {
+  /* Ajustes generales para tablet/mobile */
+  .chatbox__main-container {
+    height: 100%;
+  }
+
+  /* Header más compacto */
+  .chatbox__header {
+    padding: 10px 12px;
+    max-height: none;
+  }
+
+  .chatbox__header__name {
+    font-size: 16px;
+  }
+
+  .chatbox__header__id {
+    font-size: 13px;
+  }
+
+  /* Contenedor de mensajes */
+  .chatbox__chat-container {
+    min-height: calc(100vh - 160px);
+    padding-bottom: 0;
+  }
+
+  /* Input area fijo en mobile */
+  .chatbox__input-area {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    background: white;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Drawer de historial a pantalla completa */
+  .history-drawer {
+    width: 100% !important;
+  }
+
+  /* Avatar más pequeño */
+  .ant-avatar {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
+
+/* Dropdown menu styles */
+.ant-dropdown-menu {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  min-width: 150px !important;
+}
+
+.ant-dropdown-menu-item {
+  padding: 8px 16px !important;
+}
+
+.menu-item-delete:hover {
+  color: #ff3b30 !important;
+  background-color: #f5f5f5 !important;
+}
+
+/* Drawer de historial */
+.history-drawer .ant-drawer-content-wrapper {
+  height: 100% !important;
+}
+
+.history-drawer .ant-drawer-body {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (max-width: 468px) {
+  .chatbox__header {
+    padding: 6px 8px;
+  }
+
+  .chatbox__content-wrapper {
+    padding: 0 8px;
+    overflow-y: scroll;
+  }
+  .chatbox__chat-container {
+    padding-bottom: 80px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .chatbox__chat-container {
+    scroll-padding-bottom: 50px;
+  }
+
+  .chatbox__input-area {
+    height: 80px;
+    overflow: hidden;
+    position: fixed;
+    bottom: 0;
+    transition: height 0.3s ease;
+  }
+
+  .chatbox__input-area.collapsed {
+    height: 30px;
+  }
+
+  .chatbox__chat-container::after {
+    content: "";
+    display: block;
+    height: 80px;
+    visibility: hidden;
+  }
+}

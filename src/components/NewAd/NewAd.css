@@ -1,0 +1,279 @@
+/* Containers */
+.newAd__main-container {
+  background-color: #f8f8f8;
+  height: 100%;
+  padding-bottom: 20px;
+}
+
+.newAd__main-col {
+  width: 100%;
+  margin: auto 200px auto 50px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.newAd__col--fullWidth {
+  width: 100%;
+  height: 100%;
+}
+
+.newAd__title input,
+.newAd__link input {
+  height: 40px;
+  border: 1px solid #e1e1e1;
+  margin-bottom: 10px;
+}
+
+.newAd__date-col--input {
+  width: 317px;
+  height: 30px;
+  margin-right: 15px;
+  border: 1px solid #e1e1e1;
+}
+
+/* Buttons */
+.newAd__back-btn {
+  font-family: Plus Jakarta Sans;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 22.68px;
+  align-items: center;
+}
+
+.newAd__save-btn {
+  margin-top: 1rem;
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 17px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  height: 45px;
+}
+
+.newAd__cancel-btn {
+  margin-top: 1rem;
+  background-color: transparent;
+  border: 1px solid #e1e1e1;
+  color: #19541f;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  height: 45px;
+  margin-left: 2rem;
+}
+
+.newAd__cancel-btn:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: transparent !important;
+  color: #19541f !important;
+  border: 1px solid #19541f !important;
+  transition: all 0.3s ease;
+}
+
+.newAd__save-btn:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.newAd__upload--icon {
+  font-size: 24px;
+  margin: auto;
+}
+
+/* Texts */
+.newAd__text {
+  font-family: Plus Jakarta Sans;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22.68px;
+  margin-bottom: 14px;
+}
+
+.newAd__upload--text {
+  font-family: Plus Jakarta Sans;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* Rich text */
+.newAd__description--input-container {
+  border: 1px solid #e5e5e5;
+  border-radius: 0 0 8px 8px;
+  padding: 12px;
+  min-height: 120px;
+  max-height: 150px;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.newAd__description--input {
+  outline: none;
+  min-height: 60px;
+}
+
+.newAd__description--input .ProseMirror {
+  width: auto;
+  height: 100%;
+  max-width: 850px;
+  max-height: 80px;
+}
+
+.newAd__description--input .ProseMirror p {
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.68px;
+}
+
+.newAd__description--toolbar {
+  display: flex;
+  gap: 12px;
+  padding: 8px;
+  border: 1px solid #e5e5e5;
+  border-bottom: none;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 8px 8px 0 0;
+}
+
+.newAd__description--toolbar button {
+  user-select: none;
+}
+.newAd__description--toolbar button.is-active {
+  background-color: #1b5c221a;
+  border-radius: 4px;
+  color: white;
+}
+
+.proseMirror-editor:focus {
+  outline: none !important;
+}
+
+/* Media Queries para responsive */
+@media (min-width: 769px) and (max-width: 1305px) {
+  .newAd__main-col > .ant-row:last-child {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+  }
+
+  .newAd__save-btn,
+  .newAd__cancel-btn {
+    width: auto !important;
+    padding: 15px 30px !important;
+  }
+}
+
+/* Tablets pequeñas (hasta 768px) */
+@media (max-width: 768px) {
+  .newAd__main-col > .ant-row:last-child {
+    gap: 16px !important;
+    flex-wrap: wrap !important;
+  }
+}
+
+@media (max-width: 780px) {
+  /* Date/Time Pickers - Versión con margin para móvil */
+  .newAd__date-row {
+    flex-direction: column !important;
+    margin-bottom: -16px; /* Compensa el margen inferior */
+  }
+  .newAd__date-col {
+    width: 100% !important;
+  }
+  .newAd__date-col .ant-picker {
+    margin-bottom: 16px !important; /* Espacio vertical entre pickers */
+  }
+  .newAd__date-col--input {
+    width: 100% !important;
+    margin-right: 0 !important;
+  }
+
+  /* Botones */
+  .newAd__save-btn,
+  .newAd__cancel-btn {
+    width: 140px !important;
+    margin: 8px !important; /* Espacio alrededor de los botones */
+  }
+
+  /* Contenedor principal */
+  .newAd__main-col {
+    margin: auto 16px !important;
+  }
+
+  /* Ajuste adicional para alinear botones en móvil */
+  .newAd__main-col > .ant-row:last-child {
+    display: flex !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    margin: 0 -8px !important;
+  }
+}
+
+/* Estilos para el contenido editable del editor */
+.ProseMirror {
+  padding: 8px;
+  line-height: 1.5;
+  outline: none;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+/* Negritas */
+.ProseMirror strong {
+  font-weight: bold;
+}
+
+.ProseMirror p {
+  margin: 0 0 8px 0;
+}
+/* Cursivas */
+.ProseMirror em {
+  font-style: italic;
+}
+
+/* Listas con viñetas */
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+/* Listas numeradas */
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+/* Alineación de texto */
+.ProseMirror p[data-text-align="left"] {
+  text-align: left;
+}
+
+.ProseMirror p[data-text-align="center"] {
+  text-align: center;
+}
+
+.ProseMirror p[data-text-align="right"] {
+  text-align: right;
+}
+
+@media (max-width: 480px) {
+  .newAd__cancel-btn,
+  .newAd__save-btn {
+    margin-top: 0 !important;
+  }
+}

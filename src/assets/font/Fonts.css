@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "Plus Jakarta Sans";   
+    font-weight: normal;
+    src: url("./PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Roboto";   
+    font-weight: normal;
+    src: url("./Roboto-Regular.ttf") format("truetype");
+}

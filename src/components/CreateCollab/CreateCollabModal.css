@@ -1,0 +1,94 @@
+.custom-modal .ant-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.custom-modal .ant-modal-content {
+  min-height: 800px;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 12px 23px 5px 23px !important;
+}
+
+.custom-modal .ant-modal-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.custom-modal .ant-modal-footer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  border-top: none;
+  gap: 14px;
+  margin-bottom: 3rem;
+}
+
+.custom-modal .ant-modal-footer .btn-cancel-create-collab,
+.custom-modal .ant-modal-footer .btn-create-collab-form {
+  margin: 0 8px;
+}
+
+.select__input {
+  font-size: 14px;
+  min-height: 50px;
+  margin: 3px auto 8px auto;
+}
+
+.select__input.ant-select-selector {
+  border-color: #d9d9d9 !important;
+}
+
+.select__input .ant-select-selector:hover,
+.select__input .ant-select-selector:focus {
+  border-color: #d9d9d9 !important;
+  box-shadow: none !important;
+}
+.btn-cancel-create-collab {
+  background-color: transparent;
+  border: 1px solid #e1e1e1;
+  color: #19541f;
+  font-size: 18px;
+  line-height: 22.84px;
+  font-weight: 600;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 9px;
+  width: 150px;
+  height: 55px;
+}
+
+.btn-create-collab-form {
+  background-color: #19541f;
+  color: #f8f8f8;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans";
+  padding: 15px;
+  border-radius: 9px;
+  width: 150px;
+  height: 55px;
+}
+
+.btn-cancel-create-collab:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: transparent !important;
+  color: #19541f !important;
+  border: 1px solid #19541f !important;
+  transition: all 0.3s ease;
+}
+
+.btn-create-collab-form:not(:disabled):not(.ant-btn-disabled):hover {
+  background-color: #0f3a14 !important;
+  color: #f8f8f8 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
